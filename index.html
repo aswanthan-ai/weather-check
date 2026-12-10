@@ -4,10 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather</title>
+    <link rel="icon" href="/assest/weather.jpg">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
 </head>
 <body>
-    
+    <div class="main">
+        <div class="search-bar">
+            <input class="search-input" type="text" placeholder="Enter the City">
+            <button class="search-icon">
+                <i class="fas fa-search"></i>
+        </div>
+        <div class="Weather-container">
+            <div class="Weather-icon">
+                <img class="we-icon" alter="Weather_icon" src="/assest/icon.png">
+            </div>
+            <div class="temperature">1°C</div>
+            <div class="City">Namakkal</div>
+        </div>
+        <div class="weather-info">
+            <div class="humidity">
+                <i class="fas fa-tint"></i>
+                <div class="humi-details">
+                    <span>20%</span>
+                    <b>Humidity</b>
+                </div>
+            </div>
+            <div class="Wind-speed">
+                <i class="fas fa-wind"></i>
+                <div class="wind-details">
+                    <span>20 km</span>
+                    <b>Wind speed</b>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
