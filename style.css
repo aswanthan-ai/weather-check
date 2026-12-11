@@ -1,118 +1,118 @@
-body{
-    background-color: rgb(0,0,0,0.3);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    width: 100vw;
+body {
+  background-color: rgb(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
 }
-.main{
-    width: 225px;
-    height: 350px;
-    padding: 20px;
-    border-radius: 7%;
-    box-shadow: 0px 0px 10px rgb(0,0,0,0.9);
-    background: #ffff;
-    background:linear-gradient(
-        313deg,
-        rgb(16,7,193)0%,
-         rgb(60,60,201)25%,
-         rgba(0,212,255,1)73%
-        );
+.main {
+  width: 225px;
+  height: 350px;
+  padding: 20px;
+  border-radius: 7%;
+  box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.9);
+  background: #ffff;
+  background: linear-gradient(
+    313deg,
+    rgb(16, 7, 193) 0%,
+    rgb(60, 60, 201) 25%,
+    rgba(0, 212, 255, 1) 73%
+  );
 }
-.search-bar{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    margin-top: 5px;
-    margin-bottom: 10px;
-}
-
-.search-input{
-    padding: 3px;
-    width: 300px;
-    height: 100%;
-    border-radius: 10px;
-    border: 0px;
-    box-shadow: 0px 0px 10px rgb(0,0,0,0.5);
-}
-.search-icon{
-    width: 45px;
-    height: 20px;
-   border-radius: 50%;
-   border: 0px;
-    box-shadow: 0px 0px 10px rgb(0,0,0,0.5);
-    
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 10px;
 }
 
-.search-icon:hover{
-    cursor: pointer;
-    background-color: hsl(58, 100%, 50%);
+.search-input {
+  padding: 3px;
+  width: 300px;
+  height: 100%;
+  border-radius: 10px;
+  border: 0px;
+  box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.5);
 }
-.weather-container{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-content: center;
-}
-.City,.temperature{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #ffff;
-    font-weight: bold;
-}
- 
-.we-icon{
-    display:flex;
-    justify-content: center;
-    align-items: center;
-    width: 100px;
-    margin-top: 20px;
-    margin-left: 60px;
-    margin-right: 60px;
-}
-.City{
-    font-size: 30px;
-    margin-top: 10px;
-    margin-bottom: 20px;
+.search-icon {
+  width: 45px;
+  height: 20px;
+  border-radius: 50%;
+  border: 0px;
+  box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.5);
 }
 
-.temperature{
-    margin-top: 10px;
-    font-size: 50px;
+.search-icon:hover {
+  cursor: pointer;
+  background-color: hsl(58, 100%, 50%);
 }
-.weather-info{
-    display:flex;
-    justify-content:space-around;
-    align-items:center;
-    color:white;
-    font-weight:lighter;
-    margin-top: 28px;
-    margin-bottom: 20px;
-    margin-right: 5px;
+.weather-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+}
+.City,
+.temperature {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffff;
+  font-weight: bold;
 }
 
-.humidity,.wind-speed{
-    display:flex;
-    align-items:center;
-    gap:8px;
+.we-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  margin-top: 20px;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+.City {
+  font-size: 30px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.temperature {
+  margin-top: 10px;
+  font-size: 50px;
+}
+.weather-info {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  font-weight: lighter;
+  margin-top: 28px;
+  margin-bottom: 20px;
+  margin-right: 5px;
+}
+
+.humidity,
+.wind-speed {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .humi-details,
-.wind-details{
-    display:flex;
-    flex-direction:column;
-    
+.wind-details {
+  display: flex;
+  flex-direction: column;
 }
 
 .humi-details p,
-.wind-details p{
-    margin:0;
+.wind-details p {
+  margin: 0;
 }
 
-.data{
-    font-size:15px;
+.data {
+  font-size: 15px;
 }
