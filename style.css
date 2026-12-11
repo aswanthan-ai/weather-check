@@ -7,8 +7,8 @@ body {
   width: 100vw;
 }
 .main {
-  width: 225px;
-  height: 350px;
+  width: 250px;
+  height:350px;
   padding: 20px;
   border-radius: 7%;
   box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.9);
@@ -38,7 +38,7 @@ body {
   border: 0px;
   box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.5);
 }
-.search-icon {
+.search-icon,.location-btn{
   width: 45px;
   height: 20px;
   border-radius: 50%;
@@ -46,7 +46,7 @@ body {
   box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.5);
 }
 
-.search-icon:hover {
+.search-icon:hover,.location-btn:hover{
   cursor: pointer;
   background-color: hsl(58, 100%, 50%);
 }

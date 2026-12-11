@@ -7,6 +7,43 @@ const temperatureEL = document.querySelector(".temperature");
 const cityEL = document.querySelector(".City");
 const humidetails = document.querySelector(".humi-details span");
 const winddetails = document.querySelector(".wind-details span");
+const locationBtn = document.querySelector(".location-btn");
+
+locationBtn.addEventListener("click", () => {
+  navigator.geolocation.getCurrentPosition(
+    async (position) => {
+      const lat = position.coords.latitude;
+      const lon = position.coords.longitude;
+      weatherByLocation(lat, lon);
+    },
+    (error) => {
+      alert("Location access denied");
+      console.log(error);
+    },
+  );
+});
+
+async function weatherByLocation(lat, lon) {
+  try {
+    const response = await fetch(
+      `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`,
+    );
+
+    if (!response.ok) {
+      throw new Error("Unable to get weather data");
+    }
+
+    const data = await response.json();
+
+    cityEL.textContent = data.name;
+    temperatureEL.textContent = `${Math.round(data.main.temp)}°C`;
+    humidetails.textContent = `${data.main.humidity}%`;
+    winddetails.textContent = `${data.wind.speed}Km/hr`;
+    weathericon.src = getweather(data.clouds.all);
+  } catch (error) {
+    console.log(error);
+  }
+}
 
 function getweather(cloud) {
   if (cloud > 50) return "./assest/cloud.webp";

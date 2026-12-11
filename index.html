@@ -1,24 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather</title>
-    <link rel="icon" href="/assest/weather.jpg">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    
+    <link rel="icon" href="/assest/weather.jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
     <div class="main">
         <div class="search-bar">
-            <input class="search-input" type="text" placeholder="Enter the City" required>
+            <input class="search-input" type="text" placeholder="Enter the City.." required />
+
             <button class="search-icon">
                 <i class="fas fa-search"></i>
+            </button>
+
+            <button class="location-btn">
+                <i class="fas fa-location-dot"></i>
+            </button>
         </div>
         <div class="weather-container">
             <div class="weather-icon">
-                <img class="we-icon" alter="weather_icon" src="/assest/cloud.webp">
+                <img class="we-icon" alter="weather_icon" src="/assest/cloud.webp" />
             </div>
             <div class="temperature">1°C</div>
             <div class="City">Namakkal</div>
@@ -42,4 +51,5 @@
     </div>
     <script type="module" src="/js/script.js"></script>
 </body>
+
 </html>
