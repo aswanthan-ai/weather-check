@@ -57,6 +57,14 @@ searchicon.addEventListener("click", () => {
   weathercheck(input);
 });
 
+searchInput.addEventListener("keydown", (event) => {
+
+    if (event.key === "Enter") {
+        searchicon.click();
+    }
+
+});
+
 async function weathercheck(city) {
   try {
     const response = await fetch(`${API_URL}${city}&appid=${API_KEY}`);
